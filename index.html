@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div class="container">
+
+        <header class="header">
+            <h1>Video Player</h1>
+            <p>Перетащите MP4 файл или выберите его вручную</p>
+        </header>
+
+        <section class="controls">
+            <div class="field">
+                <label for="videoFileInput">Видео файл</label>
+                <input type="file" id="videoFileInput" accept=".mp4">
+            </div>
+
+            <div class="field">
+                <label for="playbackRate">Скорость</label>
+                <input
+                    class="playbackrate"
+                    type="number"
+                    step="0.05"
+                    min="0.5"
+                    max="3"
+                    value="1.4"
+                >
+            </div>
+        </section>
+
+        <section class="drop-zone" id="dropZone">
+            <div class="drop-zone-content">
+                <div class="icon">📹</div>
+                <div class="title">
+                    Перетащите MP4 файл сюда
+                </div>
+                <div class="subtitle">
+                    Или выберите через кнопку выше
+                </div>
+            </div>
+        </section>
+
+        <div class="file-info" id="fileInfo">
+            Файл не выбран
+        </div>
+
+        <section class="video-wrapper">
+            <video
+                id="videoPlayer"
+                controls
+                preload="metadata"
+            ></video>
+        </section>
+
+    </div>
+</body>
+</html>
