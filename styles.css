@@ -103,10 +103,77 @@ body {
     background: black;
     border-radius: 16px;
     overflow: hidden;
-    box-shadow: 0 10px 30px rgba(0,0,0,.4);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .4);
 }
 
 #videoPlayer {
     width: 100%;
     display: block;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f1117;
+    color: white;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+p {
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+#videoFileInput {
+    display: none;
+}
+
+.controls {
+    margin-bottom: 15px;
+}
+
+.controls input {
+    padding: 6px;
+    border-radius: 6px;
+    border: none;
+}
+
+.drop-zone {
+    border: 2px dashed #4c82ff;
+    padding: 60px;
+    text-align: center;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+    background: #151924;
+}
+
+.drop-zone:hover {
+    background: #1b2130;
+}
+
+.drop-zone.dragover {
+    border-color: #00aaff;
+    background: #202a3d;
+}
+
+.file-info {
+    margin: 15px 0;
+    color: #ccc;
+}
+
+video {
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 10px;
+    background: black;
 }
